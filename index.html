@@ -332,7 +332,10 @@ html[data-theme="dark"] .card[data-category="mum-friends"] { --cat-color: #22d3e
   max-width: 40rem; margin: 0 auto;
 }
 .sheet.open { transform: translateY(0); }
-.sheet-handle { width: 2.5rem; height: 0.25rem; border-radius: 999px; background: var(--line); margin: 0.625rem auto; }
+.sheet.dragging { transition: none; }
+.sheet-handle { position: sticky; top: 0; z-index: 1; width: 100%; margin: 0 auto; padding: 0.75rem 0 0.625rem; background: var(--surface); cursor: grab; touch-action: none; }
+.sheet-handle::after { content: ""; display: block; width: 2.5rem; height: 0.25rem; border-radius: 999px; background: var(--line); margin: 0 auto; }
+.sheet-handle:active { cursor: grabbing; }
 .sheet h2 { font-size: 1.25rem; margin: 0.5rem 0; }
 .sheet-row { display: flex; justify-content: space-between; gap: 1rem; padding: 0.5rem 0; border-bottom: 1px solid var(--line); font-size: 0.9375rem; }
 .sheet-row .k { color: var(--muted); flex: 0 0 auto; }
@@ -5837,6 +5840,48 @@ function closeSheets() {
     document.querySelectorAll('.sheet').forEach(function (s) { if (!s.classList.contains('open')) s.hidden = true; });
   }, 260);
 }
+
+/* ---- Swipe down from the handle to close sheets ----
+   The handle is a sticky bar across the top of the sheet, so it stays
+   visible while the content scrolls. Dragging it moves the sheet with
+   the finger; release past a quarter of the sheet height, or with a fast
+   downward flick, dismisses it; release early springs it back. The drag
+   starts on the handle only, so scrolling inside the sheet is untouched.
+   Pointer events cover touch and mouse drag alike. */
+(function () {
+  var THRESHOLD_FRAC = 0.25, FLICK_VELOCITY = 0.5; /* px per ms */
+  document.querySelectorAll('.sheet').forEach(function (sheet) {
+    var handle = sheet.querySelector('.sheet-handle');
+    if (!handle) return;
+    var startY = 0, curY = 0, startT = 0, dragging = false, pid = null;
+    handle.addEventListener('pointerdown', function (e) {
+      if (!sheet.classList.contains('open')) return;
+      pid = e.pointerId; startY = curY = e.clientY; startT = performance.now(); dragging = true;
+      sheet.classList.add('dragging');
+      try { handle.setPointerCapture(pid); } catch (err) {}
+    });
+    handle.addEventListener('pointermove', function (e) {
+      if (!dragging || e.pointerId !== pid) return;
+      curY = e.clientY;
+      sheet.style.transform = 'translateY(' + Math.max(0, curY - startY) + 'px)';
+    });
+    function finish(e) {
+      if (!dragging || (e.pointerId !== undefined && e.pointerId !== pid)) return;
+      dragging = false;
+      sheet.classList.remove('dragging');
+      var dy = Math.max(0, curY - startY);
+      var v = dy / Math.max(1, performance.now() - startT);
+      sheet.style.transform = '';
+      if (dy > sheet.offsetHeight * THRESHOLD_FRAC || v > FLICK_VELOCITY) {
+        sheet.style.transform = 'translateY(100%)';
+        setTimeout(function () { sheet.style.transform = ''; closeSheets(); }, 260);
+      }
+    }
+    handle.addEventListener('pointerup', finish);
+    handle.addEventListener('pointercancel', finish);
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeSheets(); });
+})();
 
 /* ---- Events ---- */
 document.addEventListener('click', function (e) {
