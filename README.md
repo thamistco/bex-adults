@@ -1,1 +1,136 @@
-# bex-adults
+# Adults around Bexhill
+
+A one-page guide to adult activities around Bexhill-on-Sea, Hastings,
+St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
+social groups, classes, wellbeing, volunteering, community, faith and
+mum friends.
+Built as a standalone single file, in the style of the family
+activities page. 148 listings as of 4 December 2026 (105 confirmed,
+34 call first, 9 unverified).
+
+## Files
+
+| File | What it is |
+| --- | --- |
+| `index.html` | The whole page: styles, script and the activity data. |
+| `images/` | Photos (16:9 WebP, at most 800 px wide), each from the provider's own site. |
+
+## How it works
+
+Each activity is written once, in the `ACTIVITIES` list in `index.html`.
+Each dated session is listed in that activity's `sessions`. Tabs:
+
+- **Today** — today's sessions, with an Up next hero.
+- **Week** — the next 7 days, grouped by day, then town, then time.
+- **All** — every activity, grouped by town, with category and Free filters.
+- **Saved** — starred activities, kept in the browser's local storage.
+
+Cards show the next session time, venue, price, travel time from
+Bexhill and a verification status. Tapping a card opens a detail sheet
+with the full note, booking link or phone number, source and the date
+it was checked.
+
+Verification status: **Confirmed** means the day, time and price were
+checked against the provider's own live source for the date shown.
+**Call first** means phone to confirm before going. **Unverified**
+means at least one detail could not be confirmed from the provider's
+own source; the note names the gap. Nothing unverified is stated as
+fact.
+
+Listing order within a day: Bexhill, St Leonards, Hastings, nearby
+villages, Eastbourne, Battle, Hailsham; within a town, by start time.
+
+## Rules
+
+- No church-run groups or activities. Secular groups that merely hire
+  a church hall are fine and are named as such.
+- Real photos only, from the provider's own site. No stock photos
+  passed off as the venue, no guessed image URLs.
+- Never put any person's real name, email, phone, home address or
+  workplace into this page. Travel times are given from Bexhill; the
+  travel origin is not published on the page.
+- Pub venues are named plainly so readers can decide; they are not
+  excluded.
+- No bacon or pork-centred listings. Food listings flag pork and halal
+  status where it is known or unverified; the Curry Club halal question
+  is still open with the user.
+
+## Look
+
+Light green forestry colour scheme (moss accent #3d6b4f on pale fog
+green in light mode, light sage #93c39e on deep forest green in dark
+mode), deliberately different from the kids page's teal-blue. The header
+carries an original inline-SVG logo: a deep green rounded square with
+mountains and a fog band. No stock logos, no copied branding.
+Category label and town divider colours pass WCAG AA contrast (4.5:1)
+on the card surface in both light and dark mode; the light and dark
+values differ where one value cannot pass in both.
+
+## Freshness
+
+Listings were checked on 4 December 2026, in a second pass the same
+evening that re-checked every listing against its provider's own live
+source plus Facebook, and added 42 verified listings across the new
+categories (volunteering, wellbeing, music, food and drink socials,
+outdoor and adventure, professional networking, dance, crafts and
+making). The January 2027 Bexhill College course times and fees are
+now confirmed on the provider's course pages. A deeper pass later the
+same evening worked through all 21 remaining open listings,
+added 12 more (including Battle's first 3 listings and 5 in the
+nearby villages), and left 8 unverified and 9 call-first (down
+from 19 unverified and 2 call-first). The same pass fixed the colour
+contrast: every text colour now passes WCAG AA in both light and
+dark mode, verified by exact ratio checks and headless renders.
+There is a weekly update job (Fridays about 18:35, "Adults site weekly update") that
+re-verifies listings against provider sources and Facebook and updates
+the local file; the site is not live and has no repo, so the job never
+pushes anything to GitHub. A later pass the same evening fixed Week-view
+date scrolling (day headings now land clear of the sticky header and
+day-chips row), switched the scheme from terracotta to the green
+forestry palette with a re-run of the full WCAG AA audit (49 checks,
+all passing), removed the bacon-centred listing, flagged pork on the
+food listings, and added 11 pilates listings (The Body Junction,
+YouNique, Vikki Jones across three Hastings venues, Active Hastings
+Pilates and Lattes at two venues, plus Sea Breeze, Sportswise and Katy
+Klemen as call-first or unverified). A gap-fix pass later the same
+evening added 42 more listings after the user asked whether anything
+else had been missed like pilates: the five confirmed misses (Cooden
+Beach Golf Club, Eastbourne parkrun, Bexhill Chess Club, Hastings &
+St Leonards Chess Club, The Sovereign Centre lane swimming) plus a
+systematic audit of Ramblers groups, rugby, cricket (seasonal, left
+out), camera clubs, film societies, bridge clubs, allotments and
+gardening, ESCG Hastings courses, Towner Eastbourne, Bexhill Library
+groups, netball, adult football, darts and snooker, angling, LGBTQ+
+groups, comedy and improv, padel and pickleball. 22 of the 42 are
+confirmed and 20 are call-first; nothing unverified was added. Left
+out as dormant, seasonal or unverifiable: BATS (Bexhill Amateur
+Theatrical Society, apparently dormant since 2016, and its old
+£20/£10 fees belong to Brantham in Suffolk), Bexhill Cricket Club
+until spring, Bexhill Film Society (no evidence it exists), three
+camera clubs found only in directories, Senlac Bridge Club, allotments
+(waiting lists only), Improv-on-Sea and Hastings Photographers' Club
+(too thin to verify), and the over-50s/over-40s walking football
+sides. The Cooden Tennis & Squash entry gained the racketball
+newcomer route instead of a duplicate listing. A mum-friends pass
+later the same evening added a new "Mum friends" category with its
+own filter chip (teal label: #0e7490 light / #22d3ee dark, both
+passing WCAG AA on the card surface) and 4 new listings: Peanut's
+East Sussex Mums group (confirmed, active local posts), NCT
+Eastbourne, Hastings and Rother walk and talks (call-first, no
+current events on the branch page — check Facebook), Muma Matters
+at Muma Nurture Eastbourne (call-first, provider time conflicts
+with a listings site), and Baby Buddies breastfeeding peer support
+at Sidley Family Hub (call-first, two sources give different
+times). The existing Craft, Coffee and Cake listing at Sidley
+Family Hub moved into the new category, keeping its id so saved
+stars survive. Left out: Mush (the company is deadpooled, no
+current local activity) and Mothers of Meads Association (only a
+2013-founded Facebook group in directory listings, no current
+activity verified); Totz Klub (church-run) and the Amaze SEND
+parent group (SEND-specific) are excluded by the standing rules.
+
+Age fit: listings are chosen with adults in their late 20s and early
+30s in mind. Where a group is clearly aimed at a much older age range,
+the listing says so plainly (e.g. U3A, aimed at people no longer in
+full-time employment). No ages or personal details appear anywhere on
+the page.
