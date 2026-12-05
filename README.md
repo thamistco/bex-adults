@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 147 listings as of 5 December 2026 (105 confirmed,
-33 call first, 9 unverified).
+activities page. 154 listings as of 5 December 2026 (111 confirmed,
+34 call first, 9 unverified).
 
 ## Files
 
@@ -36,13 +36,17 @@ Each dated session is listed in that activity's `sessions`. Tabs:
 
 - **Today** — today's sessions, with an Up next hero.
 - **Week** — the next 7 days, grouped by day, then town, then time.
-- **All** — every activity, grouped by town, with category and Free filters.
+- **All** — every activity, grouped by town, with category and Free filters. Listings with no dated session (clubs, by arrangement) sit in their own "Always on / by arrangement" group at the end.
 - **Saved** — starred activities, kept in the browser's local storage.
 
 Cards show the next session time, venue, price, travel time from
 Bexhill and a verification status. Tapping a card opens a detail sheet
 with the full note, booking link or phone number, source and the date
-it was checked.
+it was checked. The detail sheet also has a Directions link (Google
+Maps search for the venue address) and, where the session has a start
+and end time, an Add to calendar link (Google Calendar). There is no
+search box yet: the family page has none to copy, so search is a
+proposal for a later pass.
 
 Verification status: **Confirmed** means the day, time and price were
 checked against the provider's own live source for the date shown.
@@ -147,6 +151,25 @@ Overnight on 5 December the scheme was rethemed from green forestry
 to beach colours (sea-blue accent on pale sand in light mode, bright
 sea aqua on deep sea in dark mode) with a new beach logo (sun over
 waves), and the full WCAG AA audit re-run (72 checks, all passing).
+
+A review audit on 5 December 2026 fixed weekday errors in six notes
+(Hastings Contemporary life drawing is Saturdays, not Fridays;
+Eastbourne Film Society's three 2027 dates were 2026 screenings;
+Improv @ The Stables 22 Mar and 26 Apr 2027 are Mondays; Nutrilicious
+11 Apr 2027 is a Sunday; South Downs Orienteers' Christmas score
+27 Dec 2026 is a Sunday; Make and Mend's closure text was a year
+stale), removed a private individual's name and funeral reference
+from the Make and Mend note, replaced the dead Kent Federation link
+for Bexhill Gardening Club with the club's own site, and checked
+four other claimed dead links (Ashtanga, Hastings Padel, Katy
+Klemen, Eastbourne Mosque activities page, BourneOut Cafe) — all
+five load, so those listings were left alone. Seven listings were
+added: Bexhill Museum, Hastings Museum and Art Gallery, Hastings
+Rowing Club, volunteering via Hastings Voluntary Action and Rother
+Voluntary Action, Sussex Wildlife Trust beginners birding at Rye
+Harbour, and the Hastings over 40s Meetup group. No evening-only
+walking group and no church-run group was added (none verified; the
+standing church exclusion applies).
 
 Age fit: listings are chosen with adults in their late 20s and early
 30s in mind. Where a group is clearly aimed at a much older age range,
