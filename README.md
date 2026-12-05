@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 154 listings as of 5 December 2026 (111 confirmed,
-34 call first, 9 unverified).
+activities page. 159 listings as of 5 December 2026 (114 confirmed,
+34 call first, 11 unverified).
 
 ## Files
 
