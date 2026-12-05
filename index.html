@@ -5,61 +5,61 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Adults around Bexhill</title>
-<meta name="theme-color" content="#3d6b4f">
+<meta name="theme-color" content="#0f5e7a">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <style>
-/* Design tokens: light green forestry palette, sage and moss greens, fog greys, mountain tones */
+/* Design tokens: beach palette, pale sand and sea-foam, sea-blue accent, deep sea dark mode */
 :root {
-  --accent: #3d6b4f;
-  --accent-strong: #2c5239;
-  --accent-soft: #dfeade;
+  --accent: #0f5e7a;
+  --accent-strong: #0a4256;
+  --accent-soft: #d9ecf2;
   --on-accent: #ffffff;
-  --surface: #fdfefd;
-  --bg: #f1f5ef;
-  --line: #d2ddd1;
-  --text: #1d2b21;
-  --muted: #5b6e5f;
+  --surface: #fffdf7;
+  --bg: #f6f1e7;
+  --line: #d8d2c2;
+  --text: #1c2b30;
+  --muted: #55666c;
   --green: #2c7a3f;
-  --green-bg: #dff0e1;
+  --green-bg: #e4f3e6;
   --amber: #7a5200;
   --amber-bg: #fdf0d2;
-  --grey: #63706a;
-  --grey-bg: #e8ede6;
+  --grey: #5f6a66;
+  --grey-bg: #efeadf;
   --radius: 0.75rem;
   --tabbar-h: 3.5rem;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --accent: #93c39e;
-    --accent-strong: #b8dcc0;
-    --accent-soft: #233829;
-    --on-accent: #0f2213;
-    --surface: #1a291f;
-    --bg: #111b14;
-    --line: #314639;
-    --text: #e9f1e6;
-    --muted: #a9bca9;
+    --accent: #7fd4e8;
+    --accent-strong: #a8e2f0;
+    --accent-soft: #14384a;
+    --on-accent: #08222c;
+    --surface: #122b33;
+    --bg: #0b1f26;
+    --line: #26414c;
+    --text: #f2ead9;
+    --muted: #b3c4c2;
     --green: #82d191;
-    --green-bg: #15301d;
+    --green-bg: #12261f;
     --amber: #f0b429;
     --amber-bg: #3a2d0e;
-    --grey: #a9b5a7;
-    --grey-bg: #253129;
+    --grey: #b0bcb4;
+    --grey-bg: #1d2f33;
   }
 }
 html[data-theme="light"] {
-  --accent: #3d6b4f; --accent-strong: #2c5239; --accent-soft: #dfeade; --on-accent: #ffffff;
-  --surface: #fdfefd; --bg: #f1f5ef; --line: #d2ddd1; --text: #1d2b21; --muted: #5b6e5f;
-  --green: #2c7a3f; --green-bg: #dff0e1; --amber: #7a5200; --amber-bg: #fdf0d2;
-  --grey: #63706a; --grey-bg: #e8ede6; color-scheme: light;
+  --accent: #0f5e7a; --accent-strong: #0a4256; --accent-soft: #d9ecf2; --on-accent: #ffffff;
+  --surface: #fffdf7; --bg: #f6f1e7; --line: #d8d2c2; --text: #1c2b30; --muted: #55666c;
+  --green: #2c7a3f; --green-bg: #e4f3e6; --amber: #7a5200; --amber-bg: #fdf0d2;
+  --grey: #5f6a66; --grey-bg: #efeadf; color-scheme: light;
 }
 html[data-theme="dark"] {
-  --accent: #93c39e; --accent-strong: #b8dcc0; --accent-soft: #233829; --on-accent: #0f2213;
-  --surface: #1a291f; --bg: #111b14; --line: #314639; --text: #e9f1e6; --muted: #a9bca9;
-  --green: #82d191; --green-bg: #15301d; --amber: #f0b429; --amber-bg: #3a2d0e;
-  --grey: #a9b5a7; --grey-bg: #253129; color-scheme: dark;
+  --accent: #7fd4e8; --accent-strong: #a8e2f0; --accent-soft: #14384a; --on-accent: #08222c;
+  --surface: #122b33; --bg: #0b1f26; --line: #26414c; --text: #f2ead9; --muted: #b3c4c2;
+  --green: #82d191; --green-bg: #12261f; --amber: #f0b429; --amber-bg: #3a2d0e;
+  --grey: #b0bcb4; --grey-bg: #1d2f33; color-scheme: dark;
 }
 * { box-sizing: border-box; }
 body {
@@ -149,15 +149,15 @@ a { color: var(--accent); }
   content: ''; flex: 1; height: 2px; border-radius: 2px;
   background: var(--town-color, var(--accent)); opacity: 0.5;
 }
-.town-divider[data-town="bexhill"] { --town-color: #2c5239; }
+.town-divider[data-town="bexhill"] { --town-color: #0a4256; }
 .town-divider[data-town="st-leonards"] { --town-color: #6558c5; }
 .town-divider[data-town="hastings"] { --town-color: #c2185b; }
-.town-divider[data-town="villages"] { --town-color: #2e7d4f; }
+.town-divider[data-town="villages"] { --town-color: #276b41; }
 .town-divider[data-town="eastbourne"] { --town-color: #1a66c2; }
 .town-divider[data-town="battle"] { --town-color: #8d5a2b; }
 .town-divider[data-town="hailsham"] { --town-color: #8f5c08; }
 @media (prefers-color-scheme: dark) {
-  .town-divider[data-town="bexhill"] { --town-color: #93c39e; }
+  .town-divider[data-town="bexhill"] { --town-color: #7fd4e8; }
   .town-divider[data-town="st-leonards"] { --town-color: #a79bfa; }
   .town-divider[data-town="hastings"] { --town-color: #f27ba7; }
   .town-divider[data-town="villages"] { --town-color: #5fce8a; }
@@ -165,14 +165,14 @@ a { color: var(--accent); }
   .town-divider[data-town="battle"] { --town-color: #d9a05b; }
   .town-divider[data-town="hailsham"] { --town-color: #e3b341; }
 }
-html[data-theme="light"] .town-divider[data-town="bexhill"] { --town-color: #2c5239; }
+html[data-theme="light"] .town-divider[data-town="bexhill"] { --town-color: #0a4256; }
 html[data-theme="light"] .town-divider[data-town="st-leonards"] { --town-color: #6558c5; }
 html[data-theme="light"] .town-divider[data-town="hastings"] { --town-color: #c2185b; }
-html[data-theme="light"] .town-divider[data-town="villages"] { --town-color: #2e7d4f; }
+html[data-theme="light"] .town-divider[data-town="villages"] { --town-color: #276b41; }
 html[data-theme="light"] .town-divider[data-town="eastbourne"] { --town-color: #1a66c2; }
 html[data-theme="light"] .town-divider[data-town="battle"] { --town-color: #8d5a2b; }
 html[data-theme="light"] .town-divider[data-town="hailsham"] { --town-color: #8f5c08; }
-html[data-theme="dark"] .town-divider[data-town="bexhill"] { --town-color: #93c39e; }
+html[data-theme="dark"] .town-divider[data-town="bexhill"] { --town-color: #7fd4e8; }
 html[data-theme="dark"] .town-divider[data-town="st-leonards"] { --town-color: #a79bfa; }
 html[data-theme="dark"] .town-divider[data-town="hastings"] { --town-color: #f27ba7; }
 html[data-theme="dark"] .town-divider[data-town="villages"] { --town-color: #5fce8a; }
@@ -368,11 +368,11 @@ html[data-theme="dark"] .card[data-category="mum-friends"] { --cat-color: #22d3e
 <header class="app-header">
   <div class="brand">
     <svg class="logo" viewBox="0 0 48 48" role="img" aria-label="Adults around Bexhill logo">
-      <rect width="48" height="48" rx="12" fill="#3d6b4f"/>
-      <circle cx="35" cy="11" r="4" fill="#f2f7ef"/>
-      <path d="M4 36 L16 14 L24 26 L31 18 L44 36 Z" fill="#8fb89a"/>
-      <path d="M4 39 L15 24 L22 32 L28 25 L44 39 Z" fill="#cfe6d2"/>
-      <rect x="4" y="29" width="40" height="5" rx="2.5" fill="#ffffff" opacity="0.55"/>
+      <rect width="48" height="48" rx="12" fill="#0f5e7a"/>
+      <circle cx="35" cy="11" r="4" fill="#f6d98a"/>
+      <path d="M4 32 C10 27 15 27 20 32 C25 37 30 37 35 32 C38 29 42 30 44 31 L44 40 L4 40 Z" fill="#6fc3dd"/>
+      <path d="M4 37 C9 33 15 33 20 37 C25 41 31 41 36 37 C39 35 42 35 44 36 L44 44 L4 44 Z" fill="#ffffff" opacity="0.85"/>
+      <rect x="6" y="42" width="36" height="4" rx="2" fill="#eccf8f"/>
     </svg>
     <div>
       <h1>Adults around Bexhill</h1>

@@ -57,14 +57,15 @@ villages, Eastbourne, Battle, Hailsham; within a town, by start time.
 
 ## Look
 
-Light green forestry colour scheme (moss accent #3d6b4f on pale fog
-green in light mode, light sage #93c39e on deep forest green in dark
-mode), deliberately different from the kids page's teal-blue. The header
-carries an original inline-SVG logo: a deep green rounded square with
-mountains and a fog band. No stock logos, no copied branding.
+Beach theme colour scheme (sea-blue accent #0f5e7a on pale sand
+#f6f1e7 in light mode, bright sea aqua #7fd4e8 on deep sea #0b1f26 in
+dark mode). The header carries an original inline-SVG logo: a deep
+sea-blue rounded square with a sand sun over two waves and a sand
+strip at the bottom. No stock logos, no copied branding.
 Category label and town divider colours pass WCAG AA contrast (4.5:1)
 on the card surface in both light and dark mode; the light and dark
-values differ where one value cannot pass in both.
+values differ where one value cannot pass in both. The full audit
+(72 checks, all passing) is re-run whenever a colour changes.
 
 ## Freshness
 
@@ -82,9 +83,9 @@ from 19 unverified and 2 call-first). The same pass fixed the colour
 contrast: every text colour now passes WCAG AA in both light and
 dark mode, verified by exact ratio checks and headless renders.
 There is a weekly update job (Fridays about 18:35, "Adults site weekly update") that
-re-verifies listings against provider sources and Facebook and updates
-the local file; the site is not live and has no repo, so the job never
-pushes anything to GitHub. A later pass the same evening fixed Week-view
+re-verifies listings against provider sources and Facebook, updates
+the local file and pushes it live to https://thamistco.github.io/bex-adults/
+(repo thamistco/bex-adults). A later pass the same evening fixed Week-view
 date scrolling (day headings now land clear of the sticky header and
 day-chips row), switched the scheme from terracotta to the green
 forestry palette with a re-run of the full WCAG AA audit (49 checks,
@@ -128,6 +129,10 @@ current local activity) and Mothers of Meads Association (only a
 2013-founded Facebook group in directory listings, no current
 activity verified); Totz Klub (church-run) and the Amaze SEND
 parent group (SEND-specific) are excluded by the standing rules.
+Overnight on 5 December the scheme was rethemed from green forestry
+to beach colours (sea-blue accent on pale sand in light mode, bright
+sea aqua on deep sea in dark mode) with a new beach logo (sun over
+waves), and the full WCAG AA audit re-run (72 checks, all passing).
 
 Age fit: listings are chosen with adults in their late 20s and early
 30s in mind. Where a group is clearly aimed at a much older age range,
