@@ -6,6 +6,9 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Adults around Bexhill</title>
 <meta name="theme-color" content="#0f5e7a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Bexhill Adults">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <style>
@@ -5890,6 +5893,14 @@ function setHeaderH() { var h = document.querySelector('.app-header'); if (h) do
 window.addEventListener('resize', setHeaderH);
 setHeaderH();
 renderAllTabs();
+</script>
+<script>
+/* Install-as-app: register the service worker so the page opens offline after the first visit. */
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  });
+}
 </script>
 </body>
 </html>

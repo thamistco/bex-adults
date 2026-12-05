@@ -14,6 +14,20 @@ activities page. 148 listings as of 4 December 2026 (105 confirmed,
 | --- | --- |
 | `index.html` | The whole page: styles, script and the activity data. |
 | `images/` | Photos (16:9 WebP, at most 800 px wide), each from the provider's own site. |
+| `manifest.webmanifest` | Web app manifest so the site can be installed as an app on a phone home screen. |
+| `sw.js` | Service worker: caches the page, manifest, icons and photos so the installed app opens offline after the first visit. |
+| `images/icon-192.png`, `images/icon-512.png`, `images/icon-maskable-512.png`, `images/apple-touch-icon.png` | App icons generated from the beach logo (192 and 512 for Android, a maskable 512 for adaptive icons, 180 for iPhone home screens). |
+
+## Install as an app
+
+The site can be added to a phone home screen and opens like an app
+(standalone, no browser chrome) with the beach logo as its icon.
+Android (Chrome): open the site, tap the three-dot menu, then "Add to
+Home screen" (or "Install app" when offered). iPhone (Safari): open
+the site, tap Share, then "Add to Home Screen". The service worker
+caches the page on the first visit, so the app opens offline
+afterwards. When `index.html` changes, bump the `CACHE` version in
+`sw.js` so the next visit picks up the new version.
 
 ## How it works
 
