@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 148 listings as of 4 December 2026 (105 confirmed,
-34 call first, 9 unverified).
+activities page. 147 listings as of 5 December 2026 (105 confirmed,
+33 call first, 9 unverified).
 
 ## Files
 
@@ -152,4 +152,8 @@ Age fit: listings are chosen with adults in their late 20s and early
 30s in mind. Where a group is clearly aimed at a much older age range,
 the listing says so plainly (e.g. U3A, aimed at people no longer in
 full-time employment). No ages or personal details appear anywhere on
-the page.
+the page. Mum-friends listings are also only kept while their stated
+child age range still applies: a listing is removed once its age cap
+is below the age of the child it serves. Baby Buddies at Sidley Family
+Hub (capped at 0–1 year) was removed on 5 December 2026 for this
+reason.
