@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 159 listings as of 5 December 2026 (114 confirmed,
-34 call first, 11 unverified).
+activities page. 175 listings as of 6 December 2026 (125 confirmed,
+37 call first, 13 unverified).
 
 ## Files
 
@@ -100,7 +100,7 @@ nearby villages), and left 8 unverified and 9 call-first (down
 from 19 unverified and 2 call-first). The same pass fixed the colour
 contrast: every text colour now passes WCAG AA in both light and
 dark mode, verified by exact ratio checks and headless renders.
-There is a weekly update job (Fridays about 18:35, "Adults site weekly update") that
+There is a daily update job (00:37, "Adults site daily update") that
 re-verifies listings against provider sources and Facebook, updates
 the local file and pushes it live to https://thamistco.github.io/bex-adults/
 (repo thamistco/bex-adults). A later pass the same evening fixed Week-view
@@ -151,6 +151,33 @@ Overnight on 5 December the scheme was rethemed from green forestry
 to beach colours (sea-blue accent on pale sand in light mode, bright
 sea aqua on deep sea in dark mode) with a new beach logo (sun over
 waves), and the full WCAG AA audit re-run (72 checks, all passing).
+
+Daily update on 6 December 2026: all 159 listings re-verified against
+provider sources and Facebook. 18 new listings added: BAW Open Studio
+at Bexhill Museum, Guide in a Hide at Rye Harbour, free DLWP
+exhibitions, Hidden Beach NYE Xtravaganza, Ukrainian Christmas puppet
+theatre at St John's Centre, Hastings Writers' Café, free Sahaja Yoga
+meditation in Eastbourne, Eastbourne Downs and Willingdon golf clubs,
+Friends of Hastings Country Park, Phoenix Netball and Play Netball
+Eastbourne, Alexandra Park pay-and-play tennis, Green Lawn Tennis
+Club, Eastbourne Sports Park, Hampden Park squash, Battle Axes
+women's walking football, and Eastbourne Indoor Bowls. 2 removed
+(Hastings Kelp Christmas beach clean, past; Reading Friends Hastings,
+discontinued). Corrections included the Rotary venue move to The
+Relais, Nova commercial dance at £34.84 a month (not £45), the chess
+club's 18:45 start, Bexhill walking football to 11:00, and the salsa
+postcode. Crescendo Choir upgraded to confirmed; Battle Country
+Market, Leisure Leagues Hastings Monday and Improv @ The Stables
+dropped to unverified (no live source confirms them). Mum-friends all
+kept: Muma Matters covers 0–4 years, Craft, Coffee and Cake is
+adults-only, and Peanut and NCT state no child age cap. Held for now:
+Darkstar Jiu Jitsu (timetable from a secondary source only),
+Eastbourne Rowing Club and Sovereign Sailing Club (no verified times
+or prices), Bexhill Bowling Club (seasonal, dormant until April), Over
+30's Rewind and Tropicana Nights (no provider event page), Merlin's
+Run Club (group link unverified), Jazz Breakfast at BLODS (secondary
+source only), and the SWT wellbeing walk (weekday conflict between
+sources).
 
 A review audit on 5 December 2026 fixed weekday errors in six notes
 (Hastings Contemporary life drawing is Saturdays, not Fridays;
