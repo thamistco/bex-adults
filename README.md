@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 175 listings as of 6 December 2026 (125 confirmed,
-37 call first, 13 unverified).
+activities page. 192 listings as of 7 December 2026 (122 confirmed,
+53 call first, 17 unverified).
 
 ## Files
 
@@ -197,6 +197,53 @@ Voluntary Action, Sussex Wildlife Trust beginners birding at Rye
 Harbour, and the Hastings over 40s Meetup group. No evening-only
 walking group and no church-run group was added (none verified; the
 standing church exclusion applies).
+
+Daily update on 7 December 2026: every listing re-checked against
+provider sources and Facebook where usable; 135 listings verified
+that day and 57 rest on the 6 December check because provider pages
+were rate-limited (HTTP 429) or otherwise unfetchable, with their
+verified date left unchanged rather than guessed. 19 new listings
+added: Sussex Wildlife Trust weekly wellbeing walk at Rye Harbour,
+volunteering at De La Warr Pavilion, RNLI Hastings Launch Authority
+volunteer, Hastings Area Chamber of Commerce monthly networking,
+BLODS theatre society, Battle Pickleball Club, Over 30's Rewind
+Hastings Christmas Ball, Tropicana Nights 80s daytime party, Jazz
+Breakfast at BLODS Hall, Merlin's Run Club Eastbourne, St Michael's
+Hospice Run 2027, Hailsham Queers Meetup, and seven De La Warr
+Pavilion events whose prices were settled by a live check of the
+provider pages that day: The Unthanks In Winter (9 Dec, £40), A
+James Bond Concert Spectacular (18 Dec, from £31.50), The Big
+Christmas Sing-A-Long (20 Dec, from £35, likely older skew), Suzy
+Eddie Izzard's Hamlet (27 Dec, from £37; curry night add-on price
+and halal status not stated), The New Cut (27 Jan, £11.50), De La
+Roar Comedy Club (29 Jan sold out, 26 Feb £16) and Maz O'Connor &
+Charlotte Carpenter (31 Jan, £15.50). Of the 19, 9 are confirmed,
+6 call first and 4 unverified and labelled as such. 2 removed as past
+one-offs: A Soulful Christmas at DLWP and the Bexhill Lions Santa
+Dash, both 6 December. Main corrections: Leisure Leagues Hastings
+Monday was wrong in time, price and address and is now confirmed
+from the provider's county page (Mondays 18:30-19:30, 26 Enys Road,
+£6 a player / £34 a team); the Friends of Hastings Country Park
+17 January session was a wrong-year date and was removed (the 2026
+programme ended 5 December, no 2027 programme published); Battle
+Community Cinema's unconfirmed 30 December session was removed;
+Westham and Herstmonceux WI January dates were corrected to their
+Thursday/Wednesday patterns; dead club websites for O'Sullivan's
+snooker and Bexhill Sea Angling Club were repointed to the WPBSA
+and Tribe listings; Bexhill Museum and Bexhill Leisure Centre
+Christmas hours were added; and listings whose prices or times
+conflicted between sources (among them Hollington Judo, two choirs,
+several pilates listings, Hastings & Bexhill Rugby, Eastbourne
+Photographic Society and Cooden Beach Golf Club) were dropped to
+call first with the conflict stated in the note. Past sessions were
+pruned everywhere and no unverified Christmas-week sessions were
+added. Mum-friends all kept: no verified child age cap below the
+threshold was found in any of the four; the Muma Matters cap is not
+stated on the provider page as checked that day, so it is recorded
+as unclear and the listing kept. Held for now: Darkstar Jiu Jitsu, Eastbourne Rowing
+Club and Sovereign Sailing Club (still no verified times/prices),
+Bexhill Bowling Club (seasonal), and groups aimed at people in
+their 20s and 30s, where no general local group was found to list.
 
 Age fit: listings are chosen with adults in their late 20s and early
 30s in mind. Where a group is clearly aimed at a much older age range,
