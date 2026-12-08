@@ -87,7 +87,7 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were checked on 4 December 2026, in a second pass the same
+Listings were last checked on 8 December 2026 (102 of 192 re-verified against provider sources that day; the rest keep their 6-7 December verified dates where provider pages could not be fetched). That pass removed the bacon-centred cycling listing, added 19 new listings (Meetup lunch and walking groups, Silent Fitness, Crown Hastings workshops, Ghost Story Parlour, Sussex Wildlife Trust Eastbourne talks, Trees in Winter, Padel People Sedlescombe, Under-5s Stay and Play Broomgrove, Hailsham photographic and choral societies, and volunteering with Bexhill Museum, Bexhill Lions, Tidy Up St Leonards, Emmaus, Battle Museum and the Bale House), corrected times/prices/dates across the file, flagged Christmas closures and pork/halal status, and rolled sessions forward. Earlier: listings were checked on 4 December 2026, in a second pass the same
 evening that re-checked every listing against its provider's own live
 source plus Facebook, and added 42 verified listings across the new
 categories (volunteering, wellbeing, music, food and drink socials,
