@@ -7588,6 +7588,8 @@ function renderToday() {
   bands.innerHTML = items.length ? cardsWithDividers(items) :
     '<div class="empty">Nothing listed for today.<br>Check the Week tab for the next sessions.</div>';
 }
+let weekSpy = null;
+let weekSpyScroll = null;
 function renderWeek() {
   const tk = todayKey();
   const chips = document.getElementById('dayChips');
@@ -7613,6 +7615,53 @@ function renderWeek() {
     html += '</div>';
   });
   wrap.innerHTML = html;
+  /* Scrollspy: highlight the date chip for the day currently under the
+     sticky header + chips, so the date at the top follows the scroll.
+     (Previously the highlight only changed on tap, never on scroll.)
+     The current day is the last one whose heading has reached the line
+     under the sticky bar; recomputed from live positions on scroll, so
+     it also settles correctly after a tap's smooth scroll lands. */
+  if (weekSpy) weekSpy.disconnect();
+  if (weekSpyScroll) window.removeEventListener('scroll', weekSpyScroll);
+  /* The line under the sticky header + day chips: a day counts as current
+     once its heading reaches it. Measured live on each update so it is
+     exact while the Week panel is visible, with a rem fallback for when
+     it is hidden at render time. */
+  const spyOffset = function () {
+    const header = document.querySelector('.app-header');
+    const chipsBar = document.querySelector('.day-chips');
+    const remPx = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+    const headerH = header ? header.offsetHeight : Math.round(remPx * 5.5);
+    const chipsH = chipsBar && chipsBar.offsetHeight ? chipsBar.offsetHeight : Math.round(remPx * 5) - 12;
+    return headerH + chipsH + 12;
+  };
+  const updateCurrentDay = function () {
+    const sections = wrap.querySelectorAll('[id^="day-"]');
+    if (!sections.length) return;
+    const offset = spyOffset();
+    let current = null;
+    sections.forEach(function (el) {
+      if (el.getBoundingClientRect().top <= offset + 2) current = el.id.slice(4);
+    });
+    if (!current) current = sections[0].id.slice(4);
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+      current = sections[sections.length - 1].id.slice(4);
+    }
+    document.querySelectorAll('.day-chip').forEach(function (c) {
+      c.setAttribute('aria-current', c.dataset.day === current ? 'true' : 'false');
+    });
+  };
+  if ('IntersectionObserver' in window) {
+    weekSpy = new IntersectionObserver(updateCurrentDay, { rootMargin: '-' + spyOffset() + 'px 0px -55% 0px' });
+    wrap.querySelectorAll('[id^="day-"]').forEach(function (el) { weekSpy.observe(el); });
+  }
+  let spyTick = false;
+  weekSpyScroll = function () {
+    if (spyTick) return;
+    spyTick = true;
+    requestAnimationFrame(function () { spyTick = false; updateCurrentDay(); });
+  };
+  window.addEventListener('scroll', weekSpyScroll, { passive: true });
 }
 function renderAll() {
   const wrap = document.getElementById('allGroups');
