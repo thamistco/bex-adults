@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 192 listings as of 7 December 2026 (122 confirmed,
-53 call first, 17 unverified).
+activities page. 220 listings as of 9 December 2026 (115 confirmed,
+86 call first, 19 unverified).
 
 ## Files
 
@@ -87,7 +87,28 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were last checked on 8 December 2026 (102 of 192 re-verified against provider sources that day; the rest keep their 6-7 December verified dates where provider pages could not be fetched). That pass removed the bacon-centred cycling listing, added 19 new listings (Meetup lunch and walking groups, Silent Fitness, Crown Hastings workshops, Ghost Story Parlour, Sussex Wildlife Trust Eastbourne talks, Trees in Winter, Padel People Sedlescombe, Under-5s Stay and Play Broomgrove, Hailsham photographic and choral societies, and volunteering with Bexhill Museum, Bexhill Lions, Tidy Up St Leonards, Emmaus, Battle Museum and the Bale House), corrected times/prices/dates across the file, flagged Christmas closures and pork/halal status, and rolled sessions forward. Earlier: listings were checked on 4 December 2026, in a second pass the same
+Listings were last checked on 9 December 2026 (120 of the 210 existing
+listings re-verified against provider sources that day; the other 89
+keep their 6-8 December verified dates where provider pages returned
+HTTP 429 or no extractable detail, with no downgrade on fetch failure
+alone). That pass removed 1 past one-off (Bill Bailey at the Congress
+Theatre, 8 December), added 11 new call-first listings (TCV Sussex
+conservation volunteering, Sussex Wildlife Trust Hastings work
+parties, Stables Theatre QUIZ auditions, Eastbourne Dance Space adult
+classes, Eastbourne Astronomical Society stargazing, Hastings Mosque
+daily and Jumu'ah prayer with the Friday congregation time left
+unconfirmed, Falaise Indoor Bowls, Westerleigh Judokwai adult judo,
+English Country Dance Hastings, Eastbourne Gilbert & Sullivan
+Society and Phoenix Choir Eastbourne), corrected 76 listings
+(including Nova ballet at £34.84 a month, the Hastings chess adult
+fee unpublished so call-first, Pilates and Lattes last pre-Christmas
+session 14 December, Jazz Breakfast time/price conflict downgraded to
+unverified, and Under-5s Stay and Play Broomgrove upgraded to
+confirmed), pruned past sessions, removed unconfirmed Christmas-week
+pattern sessions, and flagged Christmas closures and pork/halal
+status. Mum-friends all kept: no provider child age cap below
+24 completed months was found (adults-only, no cap, or cap 0-5 years).
+Earlier: listings were checked on 8 December 2026 (102 of 192 re-verified against provider sources that day; the rest keep their 6-7 December verified dates where provider pages could not be fetched). That pass removed the bacon-centred cycling listing, added 19 new listings (Meetup lunch and walking groups, Silent Fitness, Crown Hastings workshops, Ghost Story Parlour, Sussex Wildlife Trust Eastbourne talks, Trees in Winter, Padel People Sedlescombe, Under-5s Stay and Play Broomgrove, Hailsham photographic and choral societies, and volunteering with Bexhill Museum, Bexhill Lions, Tidy Up St Leonards, Emmaus, Battle Museum and the Bale House), corrected times/prices/dates across the file, flagged Christmas closures and pork/halal status, and rolled sessions forward. Earlier: listings were checked on 4 December 2026, in a second pass the same
 evening that re-checked every listing against its provider's own live
 source plus Facebook, and added 42 verified listings across the new
 categories (volunteering, wellbeing, music, food and drink socials,
