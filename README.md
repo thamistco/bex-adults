@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 220 listings as of 9 December 2026 (115 confirmed,
-86 call first, 19 unverified).
+activities page. 231 listings as of 10 December 2026 (116 confirmed,
+96 call first, 19 unverified).
 
 ## Files
 
@@ -87,7 +87,26 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were last checked on 9 December 2026 (120 of the 210 existing
+Listings were last checked on 10 December 2026 (157 of the 220 existing
+listings re-verified against provider sources that day; the other 62 keep
+their 6-9 December verified dates where provider pages returned HTTP 429,
+stale crawls or no extractable detail, with no downgrade on fetch failure
+alone). That pass removed 1 past one-off (Unthanks in Winter at DLWP,
+9 December), added 12 new listings (Abbot's Wood parkrun, Art in the Park
+Grow Project, YOYO Arts Club and Just Jam at Alexandra Park, Sussex
+Wildlife Trust Microscope and Mark-Making Mondays at Rye Harbour, It's a
+Wonderful Life at the Stables Theatre, Eastbourne Chess Club, Maitreya
+Kadampa meditation classes in Bexhill, Hillbrow badminton/table-tennis
+social, No Strings Badminton Eastbourne, Battle low-impact martial arts
+and FSB Connect Eastbourne networking), corrected 115 listings
+(including provider-confirmed Christmas museum, DLWP exhibition, Ramblers
+and Cooden Beach tennis sessions, unconfirmed Christmas-week pattern
+sessions removed, the Sokyryntsi vertep downgraded to unverified with
+price unpublished, the Over-30s Rewind ball upgraded to confirmed at £15,
+and personal names/emails removed from notes), and pruned past sessions.
+Mum-friends all kept: no provider child age cap below 24 completed months
+was found (adults-only, no cap, all ages, or cap 0-5 years).
+Earlier: listings were checked on 9 December 2026 (120 of the 210 existing
 listings re-verified against provider sources that day; the other 89
 keep their 6-8 December verified dates where provider pages returned
 HTTP 429 or no extractable detail, with no downgrade on fetch failure
