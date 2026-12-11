@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 231 listings as of 10 December 2026 (116 confirmed,
-96 call first, 19 unverified).
+activities page. 240 listings as of 11 December 2026 (119 confirmed,
+101 call first, 20 unverified).
 
 ## Files
 
@@ -87,7 +87,23 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were last checked on 10 December 2026 (157 of the 220 existing
+Listings were last checked on 11 December 2026 (144 of the 231 existing
+listings re-verified against provider sources that day; the rest keep
+their 6-10 December verified dates where provider pages returned HTTP 429,
+stale crawls or no extractable detail, with no downgrade on fetch failure
+alone). That pass removed nothing, added 9 new listings (Hastings
+Fishermen's Museum, Move Play Grow Hollington, Shinewater Sports Centre
+gym, Bexhill Amateur Boxing Club beginners, Samaritans Hastings and Age UK
+Bexhill shop volunteering, Connecting Christmas Souls Eastbourne, and two
+Afterglow Orchestra concerts in Eastbourne in April 2027), corrected 55
+listings (including No Strings Badminton evening changes, Ordinary Climbers
+and Buzz Active tasters to call-first, Battle photographic sessions removed,
+SWT Rye 28 December and Abbot's Wood 2 January holiday sessions removed as
+unconfirmed, Silent Fitness to call-first, Hailsham Choral and Hillbrow to
+confirmed, and the Eastbourne lunch Meetup dates), and pruned past sessions.
+Mum-friends all kept: no provider child age cap below 24 completed months
+was found (adults-only, no cap, all ages, or cap 0-5 years).
+Earlier: listings were checked on 10 December 2026 (157 of the 220 existing
 listings re-verified against provider sources that day; the other 62 keep
 their 6-9 December verified dates where provider pages returned HTTP 429,
 stale crawls or no extractable detail, with no downgrade on fetch failure
