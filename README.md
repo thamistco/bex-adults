@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 240 listings as of 11 December 2026 (119 confirmed,
-101 call first, 20 unverified).
+activities page. 245 listings as of 12 December 2026 (122 confirmed,
+103 call first, 20 unverified).
 
 ## Files
 
@@ -87,7 +87,23 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were last checked on 11 December 2026 (144 of the 231 existing
+Listings were last checked on 12 December 2026 (127 of the 240 existing
+listings re-verified against provider sources that day; the rest keep
+their 6-11 December verified dates where provider pages returned HTTP 429,
+stale crawls or no extractable detail, with no downgrade on fetch failure
+alone). That pass removed 1 past one-off (Bexhill Museum Christmas
+Gathering, 11 December), added 6 new listings (Bus Stop Studios Bayeux
+embroidery workshop, Hastings French Lunch Club, DLWP Italian Job /
+Great Escaper film double bill, Return of the Light lantern workshop and
+procession, This Woman Runs Hastings, and BodiBlossom beginners
+contemporary dance in Eastbourne), corrected 68 listings (including
+provider-confirmed Christmas-window sessions for Body Junction induction
+30 December, Beachy Head Ramblers 30 December and Eastbourne meditation
+26 December, walking netball/football end times, Hastings walking
+football and Towner yoga Christmas breaks, and past sessions pruned),
+and kept all mum-friends listings: no provider child age cap below 24
+completed months was found.
+Earlier: listings were checked on 11 December 2026 (144 of the 231 existing
 listings re-verified against provider sources that day; the rest keep
 their 6-10 December verified dates where provider pages returned HTTP 429,
 stale crawls or no extractable detail, with no downgrade on fetch failure
