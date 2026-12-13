@@ -2,7 +2,7 @@
    icons and photos so the installed app opens offline after the first
    visit. Bump CACHE below whenever index.html changes, so the next
    visit picks up the new version. */
-const CACHE = 'bexhill-adults-v12';
+const CACHE = 'bexhill-adults-v13';
 const ASSETS = [
   '/bex-adults/',
   '/bex-adults/index.html',

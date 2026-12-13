@@ -87,7 +87,28 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were last checked on 12 December 2026 (127 of the 240 existing
+Listings were last checked on 13 December 2026 (152 of the 245 existing
+listings re-verified against provider sources that day; the rest keep
+their 6-12 December verified dates where provider pages returned HTTP 429,
+stale crawls or no extractable detail, with no downgrade on fetch failure
+alone). That pass removed 5 past one-offs/ended series (Common Clay
+festive ceramics, Over 30's Rewind Christmas ball, Silent Fitness mindful
+motion, Trees in Winter at Alexandra Park and the Crown festive wreath
+workshop, all 12 December), added 26 new listings (12 sport including
+Highwoods and Sedlescombe golf, Hastings sailing, Hailsham tennis,
+Eastbourne Rovers running/cycling, Eastbourne rugby/hockey/swimming
+masters, Ramblers Wellbeing Walks Hailsham, Gullivers bowls taster and
+Tackleway table tennis; 8 De La Warr Pavilion films/gigs January-April
+2027; Project Art Works final exhibition, Business Boost networking
+Eastbourne and Hailsham Theatres; Collage Club Eastbourne; Sussex
+Wildlife Trust Winter Bird Safari and Rye Harbour work parties),
+corrected 98 listings (including the De La Warr Pavilion exhibitions
+extended to 21 February 2027, Leisure Leagues and Muma Matters upgraded
+to confirmed, Padel People opening time, provider-confirmed Christmas
+sessions for the Sussex Wildlife Trust Rye walk, Eastbourne Sports Park
+and Hampden squash, and past sessions pruned), and kept all mum-friends
+listings: no provider child age cap below 24 completed months was found.
+Earlier: listings were checked on 12 December 2026 (127 of the 240 existing
 listings re-verified against provider sources that day; the rest keep
 their 6-11 December verified dates where provider pages returned HTTP 429,
 stale crawls or no extractable detail, with no downgrade on fetch failure
