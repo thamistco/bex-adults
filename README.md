@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 245 listings as of 12 December 2026 (122 confirmed,
-103 call first, 20 unverified).
+activities page. 271 listings as of 14 December 2026 (132 confirmed,
+121 call first, 18 unverified).
 
 ## Files
 
@@ -87,7 +87,26 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were last checked on 13 December 2026 (152 of the 245 existing
+Listings were last checked on 14 December 2026 (157 of the 266 existing
+listings re-verified against provider sources that day; the rest keep
+their 6-13 December verified dates where provider pages returned HTTP 429,
+stale crawls or no extractable detail, with no downgrade on fetch failure
+alone). That pass removed 3 past one-offs (Sussex Wildlife Trust beginners
+birding at Rye and the Sokyryntsi vertep, both 13 December, and Connecting
+Christmas Souls Eastbourne, 13 December), added 8 new listings (Bayeux
+Tapestry creative writing and singing workshop at Hastings Museum, Le
+Grand Mardi Gras Ball at White Rock Theatre, EDGE exhibition at Hastings
+Contemporary, Weight Loss Walk in Alexandra Park, Josienne Clarke and
+Kate Garner's Vintage Songbook at De La Warr Pavilion, Crystal Creative
+Salsa in Hastings, and Gals FC Bexhill women's football), corrected 110
+listings (including Alexandra Park tennis and the St Michael's Hospice
+Run upgraded to confirmed, a possible-closure warning on Hastings Padel
+from a third-party source with provider confirmation still outstanding,
+provider-confirmed Christmas sessions retained and unconfirmed
+Christmas-week pattern sessions kept out, and past sessions pruned), and
+kept all mum-friends listings: no provider child age cap below 24
+completed months was found.
+Earlier: listings were checked on 13 December 2026 (152 of the 245 existing
 listings re-verified against provider sources that day; the rest keep
 their 6-12 December verified dates where provider pages returned HTTP 429,
 stale crawls or no extractable detail, with no downgrade on fetch failure
