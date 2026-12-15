@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 271 listings as of 14 December 2026 (132 confirmed,
-121 call first, 18 unverified).
+activities page. 289 listings as of 15 December 2026 (134 confirmed,
+132 call first, 23 unverified).
 
 ## Files
 
@@ -87,7 +87,27 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were last checked on 14 December 2026 (157 of the 266 existing
+Listings were last checked on 15 December 2026 (123 of the 271 existing
+listings re-verified against fresh provider sources that day; the rest keep
+their earlier verified dates where provider pages returned HTTP 429,
+stale crawls or no extractable detail, with no downgrade on fetch failure
+alone). That pass removed no listings, added 18 new listings (three De La
+Warr Pavilion films in January 2027, Morchella at Crafted at Powdermills,
+Friends of Alexandra Park gardening volunteering, Hastings Community
+Network open mic, Eastbourne Fun for Over 50's Meetup, walking cricket in
+Bexhill, Egerton Park adult tennis, Wave Active Sunday badminton and
+Hampden Park darts, Battle Theatrical Society, Battle historical society
+lecture, Battle Arts Group winter painting, Ticehurst Stay and Play,
+Citadel befrienders, Sustenance community kitchen volunteers and Hastings
+Museum Local Studies drop-in), corrected 99 listings (including Eastbourne
+No Strings Badminton upgraded to confirmed, Hidden Beach New Year's Eve
+marked sold out, Battle Community Cinema's 27 January film added, Hastings
+Padel kept call-first with its possible temporary closure still not
+provider-confirmed, provider-confirmed Christmas sessions retained and
+unconfirmed Christmas-week pattern sessions kept out, and past sessions
+pruned), and kept all mum-friends listings: every provider child age cap
+found was 5 years or no cap stated.
+Earlier: listings were checked on 14 December 2026 (157 of the 266 existing
 listings re-verified against provider sources that day; the rest keep
 their 6-13 December verified dates where provider pages returned HTTP 429,
 stale crawls or no extractable detail, with no downgrade on fetch failure
