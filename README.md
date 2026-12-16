@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 289 listings as of 15 December 2026 (134 confirmed,
-132 call first, 23 unverified).
+activities page. 297 listings as of 16 December 2026 (136 confirmed,
+135 call first, 26 unverified).
 
 ## Files
 
@@ -87,7 +87,25 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were last checked on 15 December 2026 (123 of the 271 existing
+Listings were last checked on 16 December 2026 (114 of the 289 existing
+listings re-verified against fresh provider sources that day; the rest keep
+their earlier verified dates where provider pages returned HTTP 429,
+stale crawls or no extractable detail, with no downgrade on fetch failure
+alone). That pass removed no listings, added 8 new listings (Run, Walk,
+Talk in Alexandra Park, Race for Life Hastings 2027, Sussex Wildlife
+Trust Christmas family litter pick at Rye, White Rock Archers have-a-go,
+Phyre Fiesta salsa social 2027, Hastings Old Town Mama Circles, True
+Crime Museum ghost hunt and Hastings Half Marathon 2027), corrected 85
+listings (including Tropicana Nights downgraded to unverified on a ticket
+price conflict, Nova Adult Commercial Dance sessions cleared after its
+booking page expired with no January restart found, Eastbourne Rugby
+corrected to three senior teams, Rother Ramblers provider-confirmed
+20 December and 2 January walks added, Hastings Padel's unconfirmed dated
+session removed, provider-confirmed Christmas sessions retained and
+unconfirmed Christmas-week pattern sessions kept out, and past sessions
+pruned), and kept all mum-friends listings: every provider child age cap
+found was 5 years or no cap stated, with unclear caps kept and noted.
+Earlier: listings were checked on 15 December 2026 (123 of the 271 existing
 listings re-verified against fresh provider sources that day; the rest keep
 their earlier verified dates where provider pages returned HTTP 429,
 stale crawls or no extractable detail, with no downgrade on fetch failure
