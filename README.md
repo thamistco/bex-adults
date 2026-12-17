@@ -87,7 +87,25 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were last checked on 16 December 2026 (114 of the 289 existing
+Listings were last checked on 17 December 2026 (151 of the 297 existing
+listings re-verified against fresh provider sources that day; the rest keep
+their earlier verified dates where provider pages returned HTTP 429,
+stale crawls or no extractable detail, with no downgrade on fetch failure
+alone). That pass removed 2 listings whose announced dates had passed
+(Creative Chat Eastbourne and the Belle and Sebastian DLWP one-off on
+16 December), added 8 new listings (Creative Memories of Alexandra Park
+workshops, Ultimate Sussex Network Go Slow in Hailsham, FSB Connect
+Hastings, Hastings Means Business February breakfast, Maitreya meditation
+in Eastbourne, South Saxons Hockey Club Hastings, Friends of Rye Harbour
+walks and the Sussex Wildlife Trust Castle Water bird walk), corrected 64
+listings (including Hastings Commons Common Room downgraded to call-first
+because its provider page gives no days or hours, TCV confirming no
+sessions between Christmas and New Year with a 4 January restart,
+provider-confirmed Christmas sessions retained and unconfirmed
+Christmas-week pattern sessions kept out, and past sessions pruned), and
+kept all mum-friends listings: every provider child age cap found was
+5 years or no cap stated, with unclear caps kept and noted.
+Earlier: listings were checked on 16 December 2026 (114 of the 289 existing
 listings re-verified against fresh provider sources that day; the rest keep
 their earlier verified dates where provider pages returned HTTP 429,
 stale crawls or no extractable detail, with no downgrade on fetch failure
