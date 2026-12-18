@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 297 listings as of 16 December 2026 (136 confirmed,
-135 call first, 26 unverified).
+activities page. 307 listings as of 18 December 2026 (138 confirmed,
+145 call first, 24 unverified).
 
 ## Files
 
@@ -87,25 +87,30 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were last checked on 17 December 2026 (151 of the 297 existing
+Listings were last checked on 18 December 2026 (186 of the 303 existing
 listings re-verified against fresh provider sources that day; the rest keep
 their earlier verified dates where provider pages returned HTTP 429,
 stale crawls or no extractable detail, with no downgrade on fetch failure
-alone). That pass removed 2 listings whose announced dates had passed
-(Creative Chat Eastbourne and the Belle and Sebastian DLWP one-off on
-16 December), added 8 new listings (Creative Memories of Alexandra Park
-workshops, Ultimate Sussex Network Go Slow in Hailsham, FSB Connect
-Hastings, Hastings Means Business February breakfast, Maitreya meditation
-in Eastbourne, South Saxons Hockey Club Hastings, Friends of Rye Harbour
-walks and the Sussex Wildlife Trust Castle Water bird walk), corrected 64
-listings (including Hastings Commons Common Room downgraded to call-first
-because its provider page gives no days or hours, TCV confirming no
-sessions between Christmas and New Year with a 4 January restart,
-provider-confirmed Christmas sessions retained and unconfirmed
-Christmas-week pattern sessions kept out, and past sessions pruned), and
-kept all mum-friends listings: every provider child age cap found was
-5 years or no cap stated, with unclear caps kept and noted.
-Earlier: listings were checked on 16 December 2026 (114 of the 289 existing
+alone). That pass removed 2 listings whose one-off dates had passed
+(Sussex Wildlife Trust Winter Bird Safari at Rye and Ghost Story Parlour
+Hastings, both 17 December), added 6 new listings (DLWP Skills and Careers
+Day at Sidley Hub, Active Hastings Lean In To It and Weight Management
+Pilates, Umbrella Sussex Fabulous Fundraiser, YouNique Gong Bath in
+Bexhill and Hastings Club Weekend U1800 Chess), corrected 63 listings
+(including Hastings parkrun Christmas Day, Boxing Day and New Year's Day
+sessions from the provider roster with a check-before-travelling note,
+Nova Adult Classical Ballet downgraded to call-first after its booking
+instance expired, Sussex Wildlife Trust Christmas litter pick upgraded to
+confirmed and free, Hastings Mosque upgraded to confirmed, provider-
+confirmed Christmas sessions retained, unconfirmed Christmas-week pattern
+sessions kept out, and past sessions pruned), and kept all mum-friends
+listings: every provider child age cap found was 5 years, adults-only or
+no cap stated, with unclear caps kept and noted. A 55-plus singles club
+found in discovery was not added, as it is clearly aimed at a much older
+age range and its Wednesday pattern was contradictory.
+Earlier: listings were checked on 17 December 2026 (151 of the 297 existing
+listings re-verified that day, 2 removed, 8 added, 64 corrected).
+Earlier still: listings were checked on 16 December 2026 (114 of the 289 existing
 listings re-verified against fresh provider sources that day; the rest keep
 their earlier verified dates where provider pages returned HTTP 429,
 stale crawls or no extractable detail, with no downgrade on fetch failure
