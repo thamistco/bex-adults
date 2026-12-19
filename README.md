@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 307 listings as of 18 December 2026 (138 confirmed,
-145 call first, 24 unverified).
+activities page. 312 listings as of 19 December 2026 (141 confirmed,
+148 call first, 23 unverified).
 
 ## Files
 
@@ -87,7 +87,27 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were last checked on 18 December 2026 (186 of the 303 existing
+Listings were last checked on 19 December 2026 (151 of the 307 existing
+listings re-verified against fresh provider sources that day; the rest keep
+their earlier verified dates where provider pages returned HTTP 429,
+stale crawls or no extractable detail, with no downgrade on fetch failure
+alone). That pass removed 1 past one-off (James Bond concert at De La Warr
+Pavilion, 18 December), added 6 new listings (pickleball at Bexhill Leisure
+Centre, Hastings YMCA badminton, restorative yoga at Yoga-Life Eastbourne,
+A Night of Flamenco at Kino-Teatr, Sussex Wildlife Trust Winter Bird Safari
+at Rye in January, and Thurs-Gays at PRIV Eastbourne), corrected 154
+listings (including Eastbourne parkrun festive sessions provider-confirmed
+for 25 and 26 December and 1 January, Abbot's Wood confirmed not running on
+25 December or 1 January, Hidden Beach New Year's Eve marked sold out,
+Battle martial arts closed until 4 January, Tropicana Nights and Bexhill
+Library Knit and Natter upgraded to confirmed, Casa Coquina and De La Roar
+downgraded to call-first, provider-confirmed Christmas sessions retained,
+unconfirmed Christmas-week pattern sessions kept out, and past sessions
+pruned), and kept all mum-friends listings: every provider child age cap
+found was 5 years, adults-only or no cap stated, with unclear caps kept and
+noted. A 55-plus social group and an 18-25 creative social found in
+discovery were not added on age fit.
+Earlier: listings were checked on 18 December 2026 (186 of the 303 existing
 listings re-verified against fresh provider sources that day; the rest keep
 their earlier verified dates where provider pages returned HTTP 429,
 stale crawls or no extractable detail, with no downgrade on fetch failure
