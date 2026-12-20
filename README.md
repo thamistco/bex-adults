@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 312 listings as of 19 December 2026 (141 confirmed,
-148 call first, 23 unverified).
+activities page. 324 listings as of 20 December 2026 (145 confirmed,
+157 call first, 22 unverified).
 
 ## Files
 
@@ -87,7 +87,29 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were last checked on 19 December 2026 (151 of the 307 existing
+Listings were last checked on 20 December 2026 (162 of the 312 existing
+listings re-verified against fresh provider sources that day; the rest keep
+their earlier verified dates where provider pages returned HTTP 429,
+stale crawls or no extractable detail, with no downgrade on fetch failure
+alone). That pass removed 4 past one-offs (South Downs Orienteers at
+Friston, Tropicana Nights Christmas party, It's a Wonderful Life at the
+Stables and Egerton Park adult tennis, all 19 December), added 16 new
+listings (Eastbourne Silent Book Club, Return to Self movement class,
+yoga and sauna at Wilmington, Active Hastings Creating a Healthier You,
+Qigong and Tai Chi in St Leonards, two Barnaby's Lounge jazz nights,
+Met Opera at Kino-Teatr, pickleball at Hillbrow and Shinewater,
+Hastings Bike Project workshop, Hastings Philharmonic Choir, Amherst
+Lawn Tennis Club, Hastings Rounders, Eastbourne Speakers Club and
+No Strings Badminton at Bexhill Leisure Centre), corrected 104 listings
+(including provider-confirmed Christmas sessions retained, unconfirmed
+Christmas-week pattern sessions kept out, Hailsham Ramblers 24 and
+31 December walks added from the provider page, Bexhill Museum exact
+Christmas dates, restorative yoga time and price corrected, Thurs-Gays
+and Sussex Wildlife Trust Castle Water upgraded, and past sessions
+pruned), and kept all mum-friends listings: every provider child age cap
+found was 5 years, adults-only or no cap stated, with unclear caps kept
+and noted.
+Earlier: listings were checked on 19 December 2026 (151 of the 307 existing
 listings re-verified against fresh provider sources that day; the rest keep
 their earlier verified dates where provider pages returned HTTP 429,
 stale crawls or no extractable detail, with no downgrade on fetch failure
