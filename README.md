@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 324 listings as of 20 December 2026 (145 confirmed,
-157 call first, 22 unverified).
+activities page. 324 listings as of 21 December 2026 (144 confirmed,
+159 call first, 21 unverified).
 
 ## Files
 
@@ -87,7 +87,27 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were last checked on 20 December 2026 (162 of the 312 existing
+Listings were last checked on 21 December 2026 (222 of the 321 existing
+listings re-verified against fresh provider sources that day; the rest keep
+their earlier verified dates where provider pages returned HTTP 429,
+stale crawls or no extractable detail, with no downgrade on fetch failure
+alone). That pass removed 3 past one-offs (Jazz Breakfast at BLODS, The
+Big Christmas Sing-A-Long at De La Warr Pavilion and the Project Art
+Works final exhibition, all 20 December), added 3 new listings (Wellbeing
+Wednesdays at Art in the Park, East Hastings Family Hub 0 to 5 stay and
+play, and Brahma Kumaris online meditation from the Eastbourne group),
+corrected 50 listings (including Wave Active Christmas badminton dates
+and prices, the unconfirmed 23 December Greek Night and 21 December
+18:00 walking football sessions removed, Hidden Beach New Year's Eve
+sold out with its price no longer shown, Sovereign Centre hours conflict
+flagged, Battle Axes and Hailsham Ramblers addresses corrected, food
+pork/halal flags added, and past sessions pruned), and kept all
+mum-friends listings: every provider child age cap found was 5 years,
+adults-only, all ages or no cap stated, with unclear caps kept and noted.
+Held for provider verification: Bexhill After Dark, a board game museum
+cafe in Hastings, and an 18-25 creative social that sits outside the
+late-20s/early-30s age fit.
+Earlier: listings were checked on 20 December 2026 (162 of the 312 existing
 listings re-verified against fresh provider sources that day; the rest keep
 their earlier verified dates where provider pages returned HTTP 429,
 stale crawls or no extractable detail, with no downgrade on fetch failure
