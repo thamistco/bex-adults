@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 324 listings as of 21 December 2026 (144 confirmed,
-159 call first, 21 unverified).
+activities page. 327 listings as of 22 December 2026 (149 confirmed,
+157 call first, 21 unverified).
 
 ## Files
 
@@ -87,7 +87,28 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were last checked on 21 December 2026 (222 of the 321 existing
+Listings were last checked on 22 December 2026 (157 of the 324 existing
+listings re-verified against fresh provider sources that day; the rest keep
+their earlier verified dates where provider pages returned HTTP 429,
+stale crawls or no extractable detail, with no downgrade on fetch failure
+alone). That pass removed 2 listings (the past Return of the Light lantern
+workshop and procession, and a still-life drawing session whose only
+provider date was past with no future date listed), added 5 new listings
+(SOUND TABLE murmuration in Eastbourne, two Barnaby's Lounge Sunday jazz
+lunches, beginners burlesque in Eastbourne and a Stick Qigong workshop in
+St Leonards), corrected listings including the unconfirmed 31 December
+Hailsham wellbeing walk and undated January Merlin's runs removed,
+provider-listed Christmas Meetup events added, DLWP exhibitions extended
+to 21 Feb 2027, Hastings Means Business and the true-crime ghost hunt
+upgraded to confirmed, the RVA wellbeing walks downgraded to call first
+over a Friday time conflict, and past sessions pruned. All mum-friends
+listings were kept: every provider child age cap found was 5 years,
+adults-only, all ages or no cap stated, with unclear caps kept and noted.
+Held for provider verification: Bexhill After Dark, a board game museum
+cafe in Hastings, Totz Klub in Battle and a St Leonards Family Hub stay
+and play (both pass the child age rule but lack provider confirmation of
+day and time), and other unverified finds with named gaps.
+Earlier: listings were checked on 21 December 2026 (222 of the 321 existing
 listings re-verified against fresh provider sources that day; the rest keep
 their earlier verified dates where provider pages returned HTTP 429,
 stale crawls or no extractable detail, with no downgrade on fetch failure
