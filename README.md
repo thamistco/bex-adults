@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 327 listings as of 22 December 2026 (149 confirmed,
-157 call first, 21 unverified).
+activities page. 340 listings as of 24 December 2026 (144 confirmed,
+175 call first, 21 unverified).
 
 ## Files
 
@@ -87,7 +87,44 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were last checked on 22 December 2026 (157 of the 324 existing
+Listings were last checked on 24 December 2026 (178 of the 327 existing
+listings re-verified against fresh provider sources that day; the rest keep
+their earlier verified dates where provider pages returned HTTP 429,
+stale crawls or no extractable detail, with no downgrade on fetch failure
+alone; the 23 December run produced verification reports but was not
+applied, so this pass supersedes it). That pass removed 1 listing (Citadel
+volunteer befrienders, run by a Christian charity recruiting through
+churches, so faith-run under the no-church-run rule), added 14 new listings
+(Bexhill After Dark 2027, Bayeux Tapestry immersive experience and
+Flamenco from Spain in Eastbourne, Psychology of Carl Jung talk in
+Hastings, Buskerteers Hastings Community Choir, Padel4all Eastbourne,
+Compton Croquet Club, Sovereign Harbour Yacht Club club sailing, Royal
+Eastbourne Golf Academy, Directors' Hub Eastbourne, Eastbourne Cricket
+Club, Eastbourne Operatic and Dramatic Society, and Cancer Research UK
+and RSPCA shop volunteering in Bexhill), and corrected listings including
+provider-confirmed Christmas sessions added (Eastbourne rugby training
+24 Dec, Hailsham wellbeing walk 31 Dec, Eastbourne lunch Meetup coffee
+morning 28 Dec), unconfirmed sessions removed (Bexhill Museum 2-3 Jan,
+Hastings chess 1 Jan, January sessions at the closed Bexhill Leisure
+Centre sports hall, Hastings walking football evenings, January Meetup
+over-50s dates not listed by the provider, Wave badminton 3 Jan, Men's
+Shed Thursdays while eligibility conflicts, YouNique Tuesday Fitness
+Pilates 5 Jan before its 12 Jan launch), status downgrades where provider
+pages conflict or omit the date (several De La Warr Pavilion events,
+Hastings Means Business, true-crime ghost hunt, Afterglow Hans Zimmer
+price conflict, Bexhill sailing, BAW Open Studio, Willingdon Golf, Play
+Netball Eastbourne, Bexhill wellbeing walk time conflict), upgrades to
+confirmed (Rother Voluntary Action walk leaders, Seven Sisters Camera
+Club, Terry Seabrook jazz trio), Hidden Beach New Year's Eve sold out
+with no price shown, and past sessions pruned. All mum-friends listings
+were kept: every provider child age cap found was 5 years, adults-only,
+all ages or no cap stated, with unclear caps kept and noted. Held for
+provider verification: Body Love Sketch Club life drawing in St Leonards
+(no direct booking link or price settled), a board game museum cafe in
+Hastings, Totz Klub in Battle and a St Leonards Family Hub stay and play,
+and other unverified finds with named gaps. No general 20s/30s social
+group in the covered towns could be verified.
+Earlier: listings were checked on 22 December 2026 (157 of the 324 existing
 listings re-verified against fresh provider sources that day; the rest keep
 their earlier verified dates where provider pages returned HTTP 429,
 stale crawls or no extractable detail, with no downgrade on fetch failure
