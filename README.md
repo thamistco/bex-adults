@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 340 listings as of 24 December 2026 (144 confirmed,
-175 call first, 21 unverified).
+activities page. 361 listings as of 25 December 2026 (146 confirmed,
+194 call first, 21 unverified).
 
 ## Files
 
@@ -87,7 +87,40 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were last checked on 24 December 2026 (178 of the 327 existing
+Listings were last checked on 25 December 2026 (254 of the 340 existing
+listings re-verified against fresh provider sources that day; the rest keep
+their earlier verified dates where provider pages returned HTTP 429,
+stale crawls or no extractable detail, with no downgrade on fetch failure
+alone). That pass removed no listings, added 21 new listings (pole walking
+in Alexandra Park, Table Talk networking lunch in St Leonards, Dark Skies
+and Pies in Battle, pottery painting evenings in Eastbourne, the Rainbow
+Alliance dining group, St Wilfrid's Hospice and Friends of Eastbourne
+Hospital volunteering, Pevensey Bay sailing, Darkstar jiu jitsu,
+Summerfields membership, Bexhill, Gildredge Park and Battle bowls clubs,
+Eastbourne Borough, Hastings United and Bexhill United football, Stables
+Theatre volunteering, Hampden Park tennis, Hellingly rugby, Hailsham
+cricket and Hastings Rock and Fell Club), and corrected 101 listings
+(mostly recurring sessions extended to about 29 January 2027 on
+provider-confirmed patterns; also Hastings parkrun Christmas Day and New
+Year's Day confirmed at 09:00, Hastings walking football Monday evenings
+back from 4 January, the Hastings Chamber January meeting settled for
+28 January at Studio 27, Eastbourne rugby training on 29 December added,
+Hastings YMCA badminton venues and Wednesday start corrected, Bexhill
+Chess Club reopening 5 January, De La Warr Art Sundays 17 January moved
+earlier, Bexhill Seagirls WI January pro-rata price, Westerleigh Judo
+venue settled at Pebsham Community Hub, Directors' Hub dated sessions,
+Eastbourne lunch Meetup holiday sessions and January dinners, a second
+Eastbourne Silent Book Club January session, and past sessions pruned).
+All mum-friends listings were kept: every provider child age cap found was
+5 years, adults-only or no cap stated, with unclear caps kept and noted.
+Held for provider verification: a 55+ singles social club in Eastbourne
+(poor age fit and a meeting-pattern conflict), the Bexhill Lions younger
+Club Branch, Eastbourne Chamber Future Leaders, Men Walking and Talking
+in St Leonards, a De La Warr Pavilion gig date and price, a Sussex
+Wildlife Trust mosaic workshop, Hastings Fat Tuesday sub-event prices,
+and other unverified finds with named gaps. No general 20s/30s social
+group in the covered towns could be verified.
+Earlier: listings were checked on 24 December 2026 (178 of the 327 existing
 listings re-verified against fresh provider sources that day; the rest keep
 their earlier verified dates where provider pages returned HTTP 429,
 stale crawls or no extractable detail, with no downgrade on fetch failure
