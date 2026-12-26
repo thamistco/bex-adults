@@ -5,8 +5,8 @@ St Leonards, Eastbourne, Battle, Hailsham and nearby villages: sport,
 social groups, classes, wellbeing, volunteering, community, faith and
 mum friends.
 Built as a standalone single file, in the style of the family
-activities page. 361 listings as of 25 December 2026 (146 confirmed,
-194 call first, 21 unverified).
+activities page. 409 listings as of 26 December 2026 (149 confirmed,
+238 call first, 22 unverified).
 
 ## Files
 
@@ -87,7 +87,38 @@ values differ where one value cannot pass in both. The full audit
 
 ## Freshness
 
-Listings were last checked on 25 December 2026 (254 of the 340 existing
+Listings were last checked on 26 December 2026 (185 of the 361 existing
+listings re-verified against fresh provider sources that day; the rest keep
+their earlier verified dates where provider pages returned HTTP 429,
+stale crawls or no extractable detail, with no downgrade on fetch failure
+alone). That pass removed 1 listing (Bexhill Foodbank volunteering,
+facilitated by Church Together in Bexhill and local churches, so
+church-run under the no-church-run rule), added 49 new listings
+(networking and business workshops in Hastings, Eastbourne and Bexhill,
+Sussex Wildlife Trust fungi film and bird safari at Rye Harbour, Hastings
+Fat Tuesday February events, Embroiderers' Guild workshops, Tanto Tango
+Eastbourne (unverified for 2027), Beauport Park and Wellshurst golf,
+Shipwreck Museum Hastings, Ramblers wellbeing walk St Leonards, Royal
+Hippodrome front-of-house volunteering, Egerton Park, Bexhill and Battle
+tennis, Bexhill, Hastings Priory and Battle cricket, Wealden Hub padel
+and football, Hailsham short mat and outdoor bowls, Hampden Park and
+St Leonards bowls, Eastbourne women's rugby, Hailsham and Hastings
+boxing, martial arts in Bexhill, Eastbourne and Hailsham, Eastbourne
+sailing, angling and squash, yoga, pilates and meditation in Bexhill,
+Battle, St Leonards and Eastbourne, and the Gofrendly women's friendship
+app), and corrected 66 listings (holiday-window sessions kept only where
+provider-confirmed for 26 December to 3 January, past sessions pruned,
+Bexhill Museum Boxing Day to 3 January opening reinstated, Bexhill Lions
+2027 younger working-age Club Branch noted, food pork/halal flags added
+where missing, and status changes where provider pages contradicted or
+settled a listing). All mum-friends listings were kept: every provider
+child age cap found was 5 years, adults-only or no cap stated, with
+unclear caps kept and noted; no mum-friends listing was removed on age
+grounds. Held for provider verification: Thursday Night Drinks Hastings
+(no venue or sign-ups yet), a 55+ singles social club in Eastbourne
+(poor age fit), and other unverified finds with named gaps. No general
+20s/30s social group in the covered towns could be verified.
+Earlier: listings were checked on 25 December 2026 (254 of the 340 existing
 listings re-verified against fresh provider sources that day; the rest keep
 their earlier verified dates where provider pages returned HTTP 429,
 stale crawls or no extractable detail, with no downgrade on fetch failure
